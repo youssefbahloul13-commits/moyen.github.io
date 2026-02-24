@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF	counter">
+<title>Moyenne Semestre 1 – IDSD</title>
+<style>
+body { font-family: Arial; margin: 20px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+th, td { border: 1px solid #999; padding: 6px; text-align: center; }
+th { background: #f0f0f0; }
+h3 { background: #ddd; padding: 8px; }
+input { width: 55px; }
+</style>
+</head>
+
+<body>
+
+<h2>Calcul Moyennes – Semestre 1 (IDSD)</h2>
+
+<!-- UE 311 -->
+<h3>UE 311 – Mathématiques Fondamentales I</h3>
+<table>
+<tr><th>Matière</th><th>Exam</th><th>TD</th><th>TP</th><th>Coef</th><th>Moy</th></tr>
+<tr><td>Mathématiques de l’ingénieur</td><td><input id="e1"></td><td><input id="td1"></td><td>-</td><td>2</td><td id="m1">-</td></tr>
+<tr><td>Statistiques descriptives</td><td><input id="e2"></td><td><input id="td2"></td><td><input id="tp2"></td><td>3.5</td><td id="m2">-</td></tr>
+<tr><td>Mesures et probabilités</td><td><input id="e3"></td><td><input id="td3"></td><td>-</td><td>2</td><td id="m3">-</td></tr>
+</table>
+<b>Moyenne UE 311 :</b> <span id="ue311">--</span>
+
+<!-- UE 312 -->
+<h3>UE 312 – Mathématiques Appliquées I</h3>
+<table>
+<tr><th>Matière</th><th>Exam</th><th>TD</th><th>TP</th><th>Coef</th><th>Moy</th></tr>
+<tr><td>Théorie des graphes</td><td><input id="e4"></td><td><input id="td4"></td><td>-</td><td>2</td><td id="m4">-</td></tr>
+<tr><td>Calcul différentiel & optimisation</td><td><input id="e5"></td><td><input id="td5"></td><td>-</td><td>2</td><td id="m5">-</td></tr>
+</table>
+<b>Moyenne UE 312 :</b> <span id="ue312">--</span>
+
+<!-- UE 313 -->
+<h3>UE 313 – Informatique Fondamentale I</h3>
+<table>
+<tr><th>Matière</th><th>Exam</th><th>TD</th><th>TP</th><th>Coef</th><th>Moy</th></tr>
+<tr><td>Algorithmique et programmation C</td><td><input id="e6"></td><td><input id="td6"></td><td><input id="tp6"></td><td>4</td><td id="m6">-</td></tr>
+<tr><td>Administration Linux</td><td><input id="e7"></td><td><input id="td7"></td><td><input id="tp7"></td><td>3</td><td id="m7">-</td></tr>
+</table>
+<b>Moyenne UE 313 :</b> <span id="ue313">--</span>
+
+<!-- UE 314 -->
+<h3>UE 314 – Informatique Appliquée I & Réseaux</h3>
+<table>
+<tr><th>Matière</th><th>Exam</th><th>TD</th><th>TP</th><th>Coef</th><th>Moy</th></tr>
+<tr><td>SGBD</td><td><input id="e8"></td><td><input id="td8"></td><td><input id="tp8"></td><td>4</td><td id="m8">-</td></tr>
+<tr><td>Réseaux TCP/IP</td><td><input id="e9"></td><td><input id="td9"></td><td><input id="tp9"></td><td>2</td><td id="m9">-</td></tr>
+<tr><td>Atelier Python</td><td><input id="e10"></td><td>-</td><td><input id="tp10"></td><td>1</td><td id="m10">-</td></tr>
+</table>
+<b>Moyenne UE 314 :</b> <span id="ue314">--</span>
+
+<!-- UE 315 -->
+<h3>UE 315 – Sciences Humaines I</h3>
+<table>
+<tr><th>Matière</th><th>Exam</th><th>TD</th><th>TP</th><th>Coef</th><th>Moy</th></tr>
+<tr><td>Droit du travail</td><td><input id="e11"></td><td><input id="td11"></td><td>-</td><td>1.5</td><td id="m11">-</td></tr>
+<tr><td>Certification TOEIC</td><td><input id="e12"></td><td><input id="td12"></td><td>-</td><td>1.5</td><td id="m12">-</td></tr>
+<tr><td>Technique de communication / DELF</td><td><input id="e13"></td><td><input id="td13"></td><td>-</td><td>1.5</td><td id="m13">-</td></tr>
+</table>
+<b>Moyenne UE 315 :</b> <span id="ue315">--</span>
+
+<br>
+<button onclick="calculer()">Calculer toutes les moyennes</button>
+
+<h2>Moyenne générale du semestre : <span id="semestre">--</span></h2>
+
+<script src="script.js"></script>
+</body>
+</html>
